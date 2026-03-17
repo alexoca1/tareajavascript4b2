@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function calcularMedia() {
+            let numero1 = document.getElementById("numero1").value;
+            let numero2 = document.getElementById("numero2").value;
+            let numero3 = document.getElementById("numero3").value;
+            let numero4 = document.getElementById("numero4").value;
+            let numero5 = document.getElementById("numero5").value;
+            let numeros = [];
+
+            numeros.push(numero1);
+            numeros.push(numero2);
+            numeros.push(numero3);
+            numeros.push(numero4);
+            numeros.push(numero5);
+            let maximo = 0;
+
+            for (let i = 0; i < 5; i++) {
+
+                if (maximo < numeros[i]) {
+                    maximo = numeros[i];
+
+                }
+            }
+
+            document.getElementById("media").value = maximo;
+
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Máximo de una lista</h1>
+    <h2>Escribe un numero en cada campo</h2>
+
+    <label for="numero1">Numero 1: </label>
+    <input type="number" id="numero1"><br>
+
+    <label for="numero2">Numero 2: </label>
+    <input type="number" id="numero2"><br>
+
+    <label for="numero3">Numero 3: </label>
+    <input type="number" id="numero3"><br>
+
+    <label for="numero4">Numero 4: </label>
+    <input type="number" id="numero4"><br>
+
+    <label for="numero5">Numero 5: </label>
+    <input type="number" id="numero5"><br>
+
+    <button type="submit" onclick="calcularMedia()" id="calcular">Hayar máximo</button><br>
+    <label for="media">Máximo de la lista: </label>
+    <input type="number" id="media" readonly>
+
+</body>
+
+</html>

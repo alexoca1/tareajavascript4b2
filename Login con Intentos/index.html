@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login con Intentos:</title>
+    
+</head>
+
+<body>
+     <h1>
+        Login con Intentos:
+    </h1>
+    <main id="principal">
+       
+    <form action="pasar.php" onsubmit="return ingresar()">
+    <label for="usuario">Usuario</label>
+    <input type="text" id="usuario"><br>
+    <label for="pass">Contraseña</label>
+    <input type="password" id="pass">
+    <input type="submit" id="ingresa"  value="enviar">
+    </form>
+    </main>
+    
+    <script>
+        
+    var cont=3;
+    function ingresar(){                
+        cont=cont-1;
+        let usuario = document.getElementById("usuario").value;
+        let pass= document.getElementById("pass").value;
+        
+       
+        if(usuario==="alex" && pass==="123abc"){
+            return true;
+        }
+        if(cont==0){
+            document.getElementById("principal").style.visibility="hidden";
+           
+            return false;
+        }
+         
+        
+        alert("usuario o contraseña erronea, te quedan "+ cont + " intentos");
+        return false;
+        
+    }
+</script>
+</body>
+</html>

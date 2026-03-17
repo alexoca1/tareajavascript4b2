@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input {
+            margin: 15px;
+        }
+    </style>
+    <script>
+        function invertirPalabra() {
+
+            let palabra = document.getElementById("palabra");
+            let palabraInversa = "";
+
+            for (let i = 0; i < palabra.value.length; i++) {
+                palabraInversa = palabraInversa + palabra.value[palabra.value.length - 1 - i];
+                alert("- " + palabraInversa[i] + " + " + palabra.value[palabra.value.length - 1 - i]);
+
+            }
+
+            document.getElementById("inversa").value = palabraInversa;
+        }
+
+    </script>
+</head>
+
+<body>
+    <h1>Inversor de strings</h1>
+    <label for="palabra">Ingresar palabra</label>
+    <input type="text" id="palabra"><br>
+    <button type="submit" onclick="invertirPalabra()">Invertir</button><br>
+    <label for="">Palabra inversa</label>
+    <input type="text" id="inversa" readonly>
+</body>
+
+</html>

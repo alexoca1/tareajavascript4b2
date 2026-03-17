@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function contarVocales() {
+            let cont=0;
+            let frase=document.getElementById("frase").value;
+            for(let i=0;i<frase.length;i++){
+                if(frase[i]=="a"){
+                    cont+=1;
+                    console.log(frase[i]);
+                }                
+            }
+            document.getElementById("contador").value=cont;
+        }
+    </script>
+</head>
+<body>
+    <h1>
+        Contador de Vocales
+    </h1>
+
+    <label for="palabra">Escribe una frase</label>
+    <input type="text" id="frase"><br>
+
+    <button type="submit" onclick="contarVocales()">Contar vocales</button><br>
+    <label for="contador">El numero de veces que se repite la vocal a  es: </label>
+    <input type="number" id="contador" readonly>
+
+</body>
+</html>

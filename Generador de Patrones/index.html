@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Patrones</title>
+    <script>
+        function imprimir(){
+            let numero=document.getElementById("numero").value;
+            let asteriscos="";
+            for(let i=0;i<numero;i++){
+                asteriscos=asteriscos+"*";
+            }
+            
+            document.getElementById("asterisco").innerHTML=asteriscos;
+        }
+    </script>
+</head>
+<body>
+    <h1>Generador de Patrones</h1>
+    <label for="numero">Escribe un numero</label>
+    <input type="number" id="numero"><br>
+    <button type="submit" onclick="imprimir()">Imprimir</button>
+    <br>
+    <p id="asterisco"></p>
+</body>
+</html>
